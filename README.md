@@ -120,12 +120,6 @@ jupyter notebook
 
 ---
 
-## 📜 Certificate & Internship
-
-This repository is part of the official **Codveda Technology** Data Science Internship.  
-All tasks were completed within the allocated 1-month internship period.
-
-🌐 [www.codveda.com](https://www.codveda.com) | 📧 support@codveda.com
 
 ---
 
